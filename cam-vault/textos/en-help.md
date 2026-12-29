@@ -59,6 +59,10 @@ Ad blocking may be the cause. Allow ads on that website in **More > Ads and Vide
 
 The browser erases cookies, logins and history whenever the vault locks.
 
+### Downloading Photos and Videos from a Page
+
+Tap **More > Download Page Media** and choose the items. They go encrypted to the **Downloads** folder. Streaming services such as YouTube, Vimeo, SoundCloud and Apple Music do not allow this, and the app blocks downloads on them.
+
 ### A Download Stopped
 
 Downloads stop when the vault locks. Download only what you have the right to keep.

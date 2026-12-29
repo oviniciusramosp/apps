@@ -59,6 +59,10 @@ O bloqueio de anúncios pode ser a causa. Permita anúncios nesse site em **Mais
 
 O navegador apaga cookies, logins e histórico sempre que o vault é bloqueado.
 
+### Baixar Fotos e Vídeos de uma Página
+
+Toque em **Mais > Baixar Mídia da Página** e escolha os itens. Eles vão cifrados para a pasta **Downloads**. Serviços de streaming, como YouTube, Vimeo, SoundCloud e Apple Music, não permitem isso, e o app bloqueia o download neles.
+
 ### Um Download Parou
 
 Os downloads param quando o vault é bloqueado. Baixe só o que você tem direito de guardar.
