@@ -6,7 +6,7 @@ Em vigor desde {data}.
 
 ## O Que o App Faz
 
-O Cam Vault guarda fotos, vídeos, áudios, PDFs, notas e outros arquivos cifrados no seu iPhone. Ele inclui um navegador, um editor de fotos e uma câmera com filtros. Dois recursos são opcionais e servem para a sua proteção:
+O Cam Vault guarda fotos, vídeos, áudios, PDFs, notas e outros arquivos cifrados no seu iPhone ou iPad. Ele inclui um navegador, um editor de fotos e uma câmera com filtros. Dois recursos são opcionais e servem para a sua proteção:
 
 - **Câmera de Disfarce:** bloqueado, o app abre como uma câmera que funciona de verdade.
 - **Vault do Ladrão:** uma segunda senha abre um vault separado, para o caso de alguém obrigar você a abrir o app.
@@ -17,7 +17,7 @@ O Cam Vault guarda fotos, vídeos, áudios, PDFs, notas e outros arquivos cifrad
 
 ## Suas Cópias
 
-O app não faz cópia do vault em nenhum serviço. Desinstalar o app ou perder o iPhone apaga o que estava nele. Mantenha outra cópia do que for insubstituível, principalmente antes de apagar os originais do app Fotos.
+O backup do iCloud é opcional e vem desligado. Sem ele, desinstalar o app ou perder o aparelho apaga o que estava no vault. Com ele, você recupera o que já tinha sido enviado, desde que tenha as palavras de recuperação e acesso à mesma conta do iCloud. O envio só avança com o vault aberto e depende do espaço e do funcionamento do iCloud. Mantenha outra cópia do que for insubstituível, principalmente antes de apagar os originais do app Fotos.
 
 ## Uso Permitido
 

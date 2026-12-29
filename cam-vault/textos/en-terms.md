@@ -6,7 +6,7 @@ Effective {data}.
 
 ## What the App Does
 
-Cam Vault keeps photos, videos, audio, PDFs, notes and other files encrypted on your iPhone. It includes a browser, a photo editor and a camera with filters. Two features are optional and exist for your protection:
+Cam Vault keeps photos, videos, audio, PDFs, notes and other files encrypted on your iPhone or iPad. It includes a browser, a photo editor and a camera with filters. Two features are optional and exist for your protection:
 
 - **Camera Disguise:** when locked, the app opens as a camera that really works.
 - **Decoy Vault:** a second passcode opens a separate vault, in case someone forces you to open the app.
@@ -17,7 +17,7 @@ Cam Vault keeps photos, videos, audio, PDFs, notes and other files encrypted on 
 
 ## Your Copies
 
-The app does not copy the vault to any service. Uninstalling the app or losing the iPhone erases what was in it. Keep another copy of anything you cannot replace, especially before you delete originals from the Photos app.
+The iCloud backup is optional and comes turned off. Without it, uninstalling the app or losing the device erases what was in the vault. With it, you can recover what had already been sent, as long as you have the recovery words and access to the same iCloud account. Sending only moves forward while the vault is open, and it depends on iCloud’s storage and availability. Keep another copy of anything you cannot replace, especially before you delete originals from the Photos app.
 
 ## Permitted Use
 

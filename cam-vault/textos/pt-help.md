@@ -1,6 +1,6 @@
 # Ajuda e Suporte
 
-Não achou a resposta? Escreva para {email} e diga o modelo do iPhone e a versão do iOS. **Nunca envie sua senha, suas palavras de recuperação ou o conteúdo do vault.** Nós não pedimos isso.
+Não achou a resposta? Escreva para {email} e diga o modelo do iPhone ou iPad e a versão do sistema. **Nunca envie sua senha, suas palavras de recuperação ou o conteúdo do vault.** Nós não pedimos isso.
 
 ## Começar
 
@@ -83,10 +83,20 @@ Vem ativado. Fotos e vídeos em tela cheia ficam ocultos quando a tela é espelh
 
 ## Trocar de iPhone
 
-O app não tem backup próprio. Antes de trocar, exporte o que quiser manter com **Compartilhar**.
+1. No aparelho antigo, ligue **Ajustes > Backup do iCloud** e deixe essa tela aberta até o envio terminar.
+2. No novo, com a mesma conta do iCloud, instale o app e toque em **Restaurar do iCloud** na primeira tela.
+3. Digite as 12 palavras de recuperação. As senhas continuam as mesmas.
+
+Depois disso, o aparelho antigo deixa de enviar. O backup não sincroniza dois aparelhos.
+
+### O Backup Não Terminou
+
+Ele só avança com o vault aberto e, a não ser que você mude isso, no Wi-Fi. Também precisa de espaço livre no seu iCloud. Para ocupar menos, use **Liberar Espaço** na mesma tela.
+
+### Sem o Backup do App
 
 Se você passou os dados pelo backup do próprio iPhone ou por migração direta, a senha não abre o vault no aparelho novo. Toque em **Esqueci a Senha** e use as palavras de recuperação.
 
 ## Desinstalar
 
-Desinstalar apaga o vault do iPhone. Antes, exporte o que quiser manter com **Compartilhar**.
+Desinstalar apaga o vault do aparelho. Antes, faça o backup do iCloud ou exporte o que quiser manter com **Compartilhar**. A cópia no iCloud não é apagada junto. Para removê-la, toque em **Apagar Backup** antes de desinstalar.

@@ -21,9 +21,9 @@ L = {
         html="pt-BR", other="en", other_name="English", badge="pt-br", badge_alt="Baixar na App Store",
         date=f"{WHEN.day} de {MONTHS[WHEN.month - 1]} de {WHEN.year}",
         nav={"help": "Ajuda", "privacy": "Privacidade", "terms": "Termos"},
-        title="Cam Vault: Cofre de Fotos e Vídeos para iPhone",
+        title="Cam Vault: Cofre de Fotos e Vídeos para iPhone e iPad",
         headline="Suas Fotos em um Cofre Gratuito",
-        lead="O Cam Vault guarda fotos, vídeos, PDFs e notas cifrados no seu iPhone. Sem anúncios, sem assinatura e sem conta.",
+        lead="O Cam Vault guarda fotos, vídeos, PDFs e notas cifrados no seu iPhone ou iPad. Sem anúncios, sem assinatura e sem conta.",
         features=[
             ("100% Gratuito", "Não existe versão paga nem compra dentro do app. Todos os recursos estão liberados."),
             ("Vault do Ladrão", "Se alguém obrigar você a abrir o app, a segunda senha abre outro vault, com o que você escolheu deixar ali."),
@@ -36,9 +36,9 @@ L = {
         html="en", other="pt", other_name="Português", badge="en-us", badge_alt="Download on the App Store",
         date=f"{WHEN:%B} {WHEN.day}, {WHEN.year}",
         nav={"help": "Help", "privacy": "Privacy", "terms": "Terms"},
-        title="Cam Vault: Private Photo and Video Vault for iPhone",
+        title="Cam Vault: Private Photo and Video Vault for iPhone and iPad",
         headline="Your Photos in a Free Vault",
-        lead="Cam Vault keeps photos, videos, PDFs and notes encrypted on your iPhone. No ads, no subscription and no account.",
+        lead="Cam Vault keeps photos, videos, PDFs and notes encrypted on your iPhone or iPad. No ads, no subscription and no account.",
         features=[
             ("100% Free", "There is no paid version and no in-app purchase. Every feature is unlocked."),
             ("Decoy Vault", "If someone forces you to open the app, the second passcode opens another vault, with what you chose to leave there."),
