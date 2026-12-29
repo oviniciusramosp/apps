@@ -61,7 +61,7 @@ O navegador apaga cookies, logins e histórico sempre que o vault é bloqueado.
 
 ### Baixar Fotos e Vídeos de uma Página
 
-Toque em **Mais > Baixar Mídia da Página** e escolha os itens. Eles vão cifrados para a pasta **Downloads**. Serviços de streaming, como YouTube, Vimeo, SoundCloud e Apple Music, não permitem isso, e o app bloqueia o download neles.
+Toque em **Mais > Baixar Mídia da Página** e escolha os itens. Eles vão cifrados para a pasta **Downloads**. O app não baixa vídeos e áudios do YouTube, Vimeo, SoundCloud, Apple Music, Spotify, Deezer, Tidal, Dailymotion e Twitch, que não permitem isso.
 
 ### Um Download Parou
 

@@ -61,7 +61,7 @@ The browser erases cookies, logins and history whenever the vault locks.
 
 ### Downloading Photos and Videos from a Page
 
-Tap **More > Download Page Media** and choose the items. They go encrypted to the **Downloads** folder. Streaming services such as YouTube, Vimeo, SoundCloud and Apple Music do not allow this, and the app blocks downloads on them.
+Tap **More > Download Page Media** and choose the items. They go encrypted to the **Downloads** folder. The app does not download videos and audio from YouTube, Vimeo, SoundCloud, Apple Music, Spotify, Deezer, Tidal, Dailymotion and Twitch, which do not allow it.
 
 ### A Download Stopped
 
