@@ -71,7 +71,7 @@ Os downloads param quando o vault é bloqueado. Baixe só o que você tem direit
 
 ### Câmera de Disfarce
 
-Com ela ativada em **Ajustes**, o app bloqueado abre como uma câmera com filtros. As fotos tiradas ali vão para o app Fotos. O modo de chegar à senha é explicado na mesma tela em que você ativa a câmera. Decore-o antes de sair. Se esquecer, escreva para o suporte.
+Com ela ativada em **Ajustes**, o app bloqueado abre como uma câmera com filtros. As fotos tiradas ali vão para o app Fotos. Ao ativar a câmera, você escolhe o comando que mostra o teclado de senhas. Decore-o antes de sair. Para trocá-lo, abra **Ajustes > Comando da Senha**. A tela em que você o escolhe também explica o que fazer se esquecer. Se não se lembrar de nenhum dos dois, escreva para o suporte.
 
 ### Vault do Ladrão
 

@@ -71,7 +71,7 @@ Downloads stop when the vault locks. Download only what you have the right to ke
 
 ### Camera Disguise
 
-With it turned on in **Settings**, the locked app opens as a camera with filters. Photos taken there go to the Photos app. The way to reach the passcode is explained on the same screen where you turn the camera on. Memorize it before you leave. If you forget it, write to support.
+With it turned on in **Settings**, the locked app opens as a camera with filters. Photos taken there go to the Photos app. When you turn the camera on, you choose the command that shows the passcode keypad. Memorize it before you leave. To change it, open **Settings > Passcode Command**. The screen where you choose it also explains what to do if you forget it. If you remember neither, write to support.
 
 ### Decoy Vault
 
