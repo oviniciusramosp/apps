@@ -2,22 +2,22 @@
 
 Em vigor desde {data}.
 
-**O que você guarda no Cam Vault é seu, e nós não temos acesso.** O app não tem conta, anúncios, rastreamento nem servidor próprio. Fotos, vídeos, documentos e notas ficam cifrados no seu iPhone e só saem dele quando você decide.
+**O que você guarda no Cam Vault é seu, e nós não temos acesso.** O app não tem conta, anúncios, rastreamento nem servidor próprio. Fotos, vídeos, documentos e notas ficam cifrados no seu iPhone ou iPad e só saem dele quando você decide.
 
 ## Quem É o Responsável
 
 O Cam Vault é oferecido por Vinícius Ramos, desenvolvedor do app e controlador dos dados tratados conforme esta política. Para qualquer assunto de privacidade, escreva para {email}.
 
-## O Que Fica Só no Seu iPhone
+## O Que Fica Só no Seu Aparelho
 
-- **Conteúdo do vault:** fotos, vídeos, áudios, PDFs, notas e outros arquivos, com nomes, pastas, miniaturas, datas e, nos downloads, o endereço de origem. Tudo é guardado cifrado. Uma cópia sem cifra pode existir por pouco tempo ao importar, compartilhar, usar AirPlay, tocar alguns formatos de áudio ou baixar arquivos que a própria página cria. O app a apaga em seguida.
+- **Conteúdo do vault, se você não ligar o backup:** fotos, vídeos, áudios, PDFs, notas e outros arquivos, com nomes, pastas, miniaturas, datas e, nos downloads, o endereço de origem. Tudo é guardado cifrado. Uma cópia sem cifra pode existir por pouco tempo ao importar, compartilhar, usar AirPlay, tocar alguns formatos de áudio ou baixar arquivos que a própria página cria. O app a apaga em seguida.
 - **Ajustes e favoritos:** suas preferências, os sites favoritos e as regras de anúncios ficam cifrados junto com o vault. Só ajustes da tela de abertura, como o ícone, a câmera e a contagem de senhas erradas, e o número de importações terminadas ficam fora dele.
 - **Senhas e palavras de recuperação:** nunca chegam a nós. Por isso, não conseguimos redefinir sua senha nem abrir o vault para ninguém.
 - **Face ID e Touch ID:** quem faz o reconhecimento é o iOS. O app só recebe a resposta de que deu certo ou não.
 
 Isso vale da mesma forma para cada vault criado no app.
 
-## O Que Sai do Seu iPhone, e Quando
+## O Que Sai do Seu Aparelho, e Quando
 
 | Quando você… | O que é enviado | Quem recebe |
 | Abre um site ou baixa algo no navegador | Endereço IP, dados comuns de navegação e o que você digitar na página | O site e os serviços que ele usa |
@@ -35,17 +35,23 @@ Cookies, logins e histórico são usados só enquanto o vault está aberto e sã
 
 Para a rede em que você está não ver os endereços que o navegador procura, o app os consulta na [Cloudflare](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/), com cifra. Você pode desligar isso em Ajustes, e então quem responde é o DNS da sua rede. Mesmo com a opção ligada, a rede ainda pode ver o nome do site no início da conexão e o endereço IP dele.
 
-## Backup do iPhone
+## Backup do iCloud
 
-O app não tem backup próprio e não envia o vault a nenhum serviço. O backup do iPhone, feito pelo iOS no iCloud ou em um computador, pode incluir os arquivos do Cam Vault, que continuam cifrados.
+O backup do app vem desligado. Se você o ligar em **Ajustes > Backup do iCloud**, o app guarda na área privada da sua conta do iCloud uma cópia cifrada dos seus vaults. Os arquivos são cifrados no aparelho antes do envio e vão com nomes aleatórios. Nós não temos acesso a essa área. A Apple guarda os arquivos e pode ver dados como o tamanho, a quantidade e as datas de envio, mas não recebe a senha nem as palavras de recuperação, que são necessárias para abrir o conteúdo. Vale também a [política de privacidade da Apple](https://www.apple.com/br/legal/privacy/).
+
+Com o backup ligado, o Cam Vault aparece nos Ajustes do iOS, na lista de apps que usam o iCloud. A cópia fica lá até você tocar em **Apagar Backup**. Desinstalar o app ou desligar o backup escolhendo manter a cópia não a apaga.
+
+## Backup Feito pelo iOS
+
+O backup do aparelho, feito pelo iOS no iCloud ou em um computador, é outro. Ele pode incluir os arquivos do Cam Vault, que continuam cifrados.
 
 ## Permissões
 
 O iOS pede sua autorização para cada uma. Você pode retirá-la nos Ajustes do iPhone.
 
-- **Câmera:** tirar fotos, ler QR codes e atender sites que você autorizar. As fotos tiradas na câmera do app vão para o app Fotos, não para o vault.
-- **Microfone:** só para sites abertos no navegador, se você autorizar.
-- **Fotos:** mostrar a última foto na câmera, salvar as fotos tiradas nela e apagar os originais que você já importou. O iOS sempre pede confirmação antes de apagar.
+- **Câmera:** tirar fotos, gravar vídeos, ler QR codes e atender sites que você autorizar. As fotos da câmera de disfarce vão para o app Fotos. As fotos e os vídeos feitos dentro do vault, pelo botão **+**, vão só para o vault.
+- **Microfone:** gravar o som dos vídeos feitos dentro do vault e atender sites abertos no navegador, se você autorizar.
+- **Fotos:** mostrar a última foto na câmera, salvar as fotos tiradas nela, procurar o que também está no vault e apagar os itens que você escolher. A procura só acontece quando você abre **Cópias no App Fotos**. A comparação é feita no aparelho, e nada é enviado a nós. Se um item estiver só nas suas Fotos do iCloud, o iOS pode baixá-lo da Apple para comparar. O iOS sempre pede confirmação antes de apagar.
 - **Face ID:** abrir o app sem digitar a senha.
 
 O app não pede acesso à sua localização nem aos seus contatos.
@@ -59,7 +65,7 @@ Não vendemos dados nem os usamos para publicidade. Se um prestador nos ajudar n
 
 ## Por Quanto Tempo e Como Apagar
 
-- **No iPhone:** o conteúdo fica até você o apagar. Desinstalar o app remove os arquivos do vault. Pequenas chaves aleatórias, que não contêm nada seu, podem permanecer na área protegida do iOS.
+- **No aparelho:** o conteúdo fica até você o apagar. Desinstalar o app remove os arquivos do vault. Pequenas chaves aleatórias, que não contêm nada seu, podem permanecer na área protegida do iOS.
 - **Nas suas mensagens ao suporte:** peça a exclusão a qualquer momento pelo e-mail acima.
 
 Sem a senha e sem as palavras de recuperação, ninguém consegue recuperar o conteúdo.

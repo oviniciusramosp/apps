@@ -2,22 +2,22 @@
 
 Effective {data}.
 
-**What you keep in Cam Vault is yours, and we have no access to it.** The app has no account, no ads, no tracking and no server of its own. Photos, videos, documents and notes stay encrypted on your iPhone and leave it only when you decide.
+**What you keep in Cam Vault is yours, and we have no access to it.** The app has no account, no ads, no tracking and no server of its own. Photos, videos, documents and notes stay encrypted on your iPhone or iPad and leave it only when you decide.
 
 ## Who Is Responsible
 
 Cam Vault is offered by Vinícius Ramos, developer of the app and controller of the data handled under this policy. For any privacy matter, write to {email}.
 
-## What Stays Only on Your iPhone
+## What Stays Only on Your Device
 
-- **Vault content:** photos, videos, audio, PDFs, notes and other files, with names, folders, thumbnails, dates and, for downloads, the source address. Everything is stored encrypted. An unencrypted copy may exist for a short time while you import, share, use AirPlay, play some audio formats or download files that a page creates itself. The app deletes it right after.
+- **Vault content, unless you turn on the backup:** photos, videos, audio, PDFs, notes and other files, with names, folders, thumbnails, dates and, for downloads, the source address. Everything is stored encrypted. An unencrypted copy may exist for a short time while you import, share, use AirPlay, play some audio formats or download files that a page creates itself. The app deletes it right after.
 - **Settings and bookmarks:** your preferences, bookmarks and ad rules are encrypted along with the vault. Only settings of the opening screen, such as the icon, the camera and the count of wrong passcodes, and the number of finished imports are kept outside it.
 - **Passcodes and recovery words:** they never reach us. That is why we cannot reset your passcode or open the vault for anyone.
 - **Face ID and Touch ID:** iOS does the recognition. The app only learns whether it worked.
 
 This applies equally to every vault created in the app.
 
-## What Leaves Your iPhone, and When
+## What Leaves Your Device, and When
 
 | When you… | What is sent | Who receives it |
 | Open a website or download something in the browser | IP address, common browsing data and what you type on the page | The website and the services it uses |
@@ -35,17 +35,23 @@ Cookies, logins and history are used only while the vault is open and are erased
 
 To keep the network you are on from seeing the addresses the browser looks up, the app asks [Cloudflare](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/) for them over an encrypted connection. You can turn this off in Settings, and your network’s DNS answers instead. Even with it on, the network may still see the website’s name when the connection starts, and its IP address.
 
-## iPhone Backup
+## iCloud Backup
 
-The app has no backup of its own and does not send the vault to any service. The iPhone backup that iOS makes, in iCloud or on a computer, may include Cam Vault’s files, which stay encrypted.
+The app’s backup comes turned off. If you turn it on in **Settings > iCloud Backup**, the app keeps an encrypted copy of your vaults in the private area of your iCloud account. Files are encrypted on the device before they are sent and carry random names. We have no access to that area. Apple stores the files and can see data such as their size, how many there are and when they were sent, but it does not receive the passcode or the recovery words, which are needed to open the content. [Apple’s privacy policy](https://www.apple.com/legal/privacy/) also applies.
+
+With the backup on, Cam Vault appears in the iOS Settings, in the list of apps that use iCloud. The copy stays there until you tap **Delete Backup**. Uninstalling the app, or turning the backup off and choosing to keep the copy, does not delete it.
+
+## Backups Made by iOS
+
+The device backup that iOS makes, in iCloud or on a computer, is a different one. It may include Cam Vault’s files, which stay encrypted.
 
 ## Permissions
 
 iOS asks for your authorization for each one. You can withdraw it in the iPhone’s Settings.
 
-- **Camera:** take photos, read QR codes and serve websites you authorize. Photos taken with the app’s camera go to the Photos app, not to the vault.
-- **Microphone:** only for websites opened in the browser, if you authorize it.
-- **Photos:** show the latest photo in the camera, save the photos taken with it and delete originals you have already imported. iOS always asks for confirmation before deleting.
+- **Camera:** take photos, record videos, read QR codes and serve websites you authorize. Photos taken with the camera disguise go to the Photos app. Photos and videos made inside the vault, with the **+** button, go only to the vault.
+- **Microphone:** record the sound of videos made inside the vault and serve websites opened in the browser, if you authorize it.
+- **Photos:** show the latest photo in the camera, save the photos taken with it, find what is also in the vault and delete the items you choose. The search only runs when you open **Copies in Photos**. The comparison is made on the device, and nothing is sent to us. If an item is only in your iCloud Photos, iOS may download it from Apple to compare. iOS always asks for confirmation before deleting.
 - **Face ID:** open the app without typing the passcode.
 
 The app does not ask for your location or your contacts.
@@ -59,7 +65,7 @@ We do not sell data or use it for advertising. If a provider helps us with suppo
 
 ## How Long, and How to Delete
 
-- **On the iPhone:** content stays until you delete it. Uninstalling the app removes the vault’s files. Small random keys, which contain nothing of yours, may remain in the protected area of iOS.
+- **On the device:** content stays until you delete it. Uninstalling the app removes the vault’s files. Small random keys, which contain nothing of yours, may remain in the protected area of iOS.
 - **In your messages to support:** ask for deletion at any time at the address above.
 
 Without the passcode and the recovery words, nobody can recover the content.

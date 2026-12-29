@@ -1,6 +1,6 @@
 # Help and Support
 
-Didn’t find the answer? Write to {email} and tell us your iPhone model and iOS version. **Never send your passcode, your recovery words or vault content.** We don’t ask for them.
+Didn’t find the answer? Write to {email} and tell us your iPhone or iPad model and system version. **Never send your passcode, your recovery words or vault content.** We don’t ask for them.
 
 ## Getting Started
 
@@ -49,6 +49,12 @@ The app keeps only the still image of a Live Photo. Keep the original in the Pho
 
 In the Photos app, tap Share and choose Cam Vault. The item is encrypted right away and appears in Imported when you open the vault.
 
+### Find What Is Both in Photos and in the Vault
+
+Open **Settings > Copies in Photos**. The app compares your photo library with the open vault and shows both versions side by side. Identical items come selected. Items that are only similar, Live Photos and photos edited in Photos do not. Check them, tap **Delete Items from Photos** and confirm when the iPhone asks. The items stay in **Recently Deleted** for up to 30 days.
+
+If a photo is missing, allow access to all photos in the iPhone Settings.
+
 ## Browser
 
 ### A Website Doesn’t Work
@@ -71,7 +77,7 @@ Downloads stop when the vault locks. Download only what you have the right to ke
 
 ### Camera Disguise
 
-With it turned on in **Settings**, the locked app opens as a camera with filters. Photos taken there go to the Photos app. The way to reach the passcode is explained on the same screen where you turn the camera on. Memorize it before you leave. If you forget it, write to support.
+With it turned on in **Settings**, the locked app opens as a camera with filters. Photos taken there go to the Photos app. When you turn the camera on, you choose the command that shows the passcode keypad. Memorize it before you leave. To change it, open **Settings > Passcode Command**. The screen where you choose it also explains what to do if you forget it. If you remember neither, write to support.
 
 ### Decoy Vault
 
@@ -83,10 +89,20 @@ It comes turned on. Photos and videos in full screen are hidden when the screen 
 
 ## Changing iPhones
 
-The app has no backup of its own. Before you change, export what you want to keep with **Share**.
+1. On the old device, turn on **Settings > iCloud Backup** and keep that screen open until it finishes sending.
+2. On the new one, with the same iCloud account, install the app and tap **Restore from iCloud** on the first screen.
+3. Enter the 12 recovery words. Your passcodes stay the same.
+
+After that, the old device stops sending. The backup does not sync two devices.
+
+### The Backup Didn’t Finish
+
+It only moves forward while the vault is open and, unless you change it, on Wi-Fi. It also needs free space in your iCloud. To use less, tap **Free Up Space** on the same screen.
+
+### Without the App’s Backup
 
 If you moved your data with the iPhone’s own backup or by direct transfer, the passcode does not open the vault on the new device. Tap **Forgot Passcode** and use the recovery words.
 
 ## Uninstalling
 
-Uninstalling erases the vault from the iPhone. First, export what you want to keep with **Share**.
+Uninstalling erases the vault from the device. First, back up to iCloud or export what you want to keep with **Share**. The copy in iCloud is not deleted with it. To remove it, tap **Delete Backup** before you uninstall.
