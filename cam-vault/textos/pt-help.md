@@ -1,0 +1,88 @@
+# Ajuda e Suporte
+
+Não achou a resposta? Escreva para {email} e diga o modelo do iPhone e a versão do iOS. **Nunca envie sua senha, suas palavras de recuperação ou o conteúdo do vault.** Nós não pedimos isso.
+
+## Começar
+
+1. Leia a apresentação do vault principal, do Vault do Ladrão e das palavras de recuperação. Depois, crie uma senha de 6 a 20 números.
+2. Anote as 12 palavras de recuperação, na ordem, em um lugar fora do iPhone.
+3. Escolha se quer criar uma segunda senha, a do Vault do Ladrão. Ela é opcional. Se tocar em Agora Não, você pode criá-la depois, nos Ajustes do vault principal.
+4. Toque em **+** para importar do app Fotos ou de Arquivos, criar uma nota ou uma pasta.
+
+## Senha e Recuperação
+
+### Esqueci a Senha
+
+Na tela de senha, toque em **Esqueci a Senha**, digite as 12 palavras na ordem e crie uma senha nova. Seu conteúdo continua no vault.
+
+### Perdi a Senha e as Palavras
+
+Não há como abrir o vault, nem com a nossa ajuda. Se o Face ID ou o Touch ID ainda abre o app, entre e exporte seus itens com **Compartilhar**.
+
+Se você perdeu só as palavras e ainda sabe a senha, crie outras em **Ajustes > Novas Palavras de Recuperação**. As antigas deixam de funcionar.
+
+### O App Pede para Esperar
+
+Depois de 5 senhas erradas, a espera começa em 1 minuto e chega a 1 hora. Fechar o app, reiniciar o iPhone ou mudar a data não a encurta.
+
+### O Face ID Parou de Funcionar no App
+
+Isso acontece quando um rosto ou dedo novo é cadastrado no iPhone. Entre com a senha e ative de novo em Ajustes.
+
+## Importar e Apagar Originais
+
+### Onde Ficam os Itens Importados
+
+Na pasta **Importados**, ou na pasta que estiver aberta quando você tocar em **+**. Para mudar, segure o item e toque em **Mover**.
+
+### As Fotos Continuam no App Fotos
+
+Importar cria uma cópia no vault. No fim, o app oferece **Apagar Originais**, e o iPhone pede uma confirmação. As fotos ficam até 30 dias no álbum **Apagados** do app Fotos. Para removê-las logo, esvazie esse álbum.
+
+Para não precisar tocar no aviso a cada importação, ative **Ajustes > Apagar Originais ao Importar**.
+
+### Importei uma Live Photo e o Movimento Sumiu
+
+O app guarda só a imagem das Live Photos. Mantenha o original no app Fotos se quiser o movimento.
+
+### Enviar pelo Menu Compartilhar
+
+No app Fotos, toque em Compartilhar e escolha o Cam Vault. O item é cifrado na hora e aparece em Importados quando você abrir o vault.
+
+## Navegador
+
+### Um Site Não Funciona
+
+O bloqueio de anúncios pode ser a causa. Permita anúncios nesse site em **Mais > Anúncios e Vídeos**.
+
+### Os Sites Pedem Login Toda Vez
+
+O navegador apaga cookies, logins e histórico sempre que o vault é bloqueado.
+
+### Um Download Parou
+
+Os downloads param quando o vault é bloqueado. Baixe só o que você tem direito de guardar.
+
+## Recursos de Proteção
+
+### Câmera de Disfarce
+
+Com ela ativada em **Ajustes**, o app bloqueado abre como uma câmera com filtros. As fotos tiradas ali vão para o app Fotos. O modo de chegar à senha é explicado na mesma tela em que você ativa a câmera. Decore-o antes de sair. Se esquecer, escreva para o suporte.
+
+### Vault do Ladrão
+
+É um vault separado, com senha, pastas e palavras de recuperação próprias. Ele serve para quando alguém obrigar você a abrir o app. Crie a senha dele no vault principal, em **Ajustes**, e guarde ali alguns itens que você não se importa em mostrar.
+
+### Desativar AirPlay
+
+Vem ativado. Fotos e vídeos em tela cheia ficam ocultos quando a tela é espelhada ou gravada. Mude em **Ajustes > Desativar AirPlay**.
+
+## Trocar de iPhone
+
+O app não tem backup próprio. Antes de trocar, exporte o que quiser manter com **Compartilhar**.
+
+Se você passou os dados pelo backup do próprio iPhone ou por migração direta, a senha não abre o vault no aparelho novo. Toque em **Esqueci a Senha** e use as palavras de recuperação.
+
+## Desinstalar
+
+Desinstalar apaga o vault do iPhone. Antes, exporte o que quiser manter com **Compartilhar**.
