@@ -49,6 +49,12 @@ O app guarda só a imagem das Live Photos. Mantenha o original no app Fotos se q
 
 No app Fotos, toque em Compartilhar e escolha o Cam Vault. O item é cifrado na hora e aparece em Importados quando você abrir o vault.
 
+### Encontrar no App Fotos o Que Já Está no Vault
+
+Abra **Ajustes > Cópias no App Fotos**. O app compara a sua fototeca com o vault aberto e mostra as duas versões lado a lado. O que é igual vem marcado. O que é só parecido, as Live Photos e as fotos editadas no Fotos não vêm. Confira, toque em **Apagar Itens do Fotos** e confirme o pedido do iPhone. Os itens ficam até 30 dias em **Apagados**.
+
+Se faltar alguma foto, permita o acesso a todas as fotos nos Ajustes do iPhone.
+
 ## Navegador
 
 ### Um Site Não Funciona

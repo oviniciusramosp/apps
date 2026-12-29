@@ -49,9 +49,9 @@ The device backup that iOS makes, in iCloud or on a computer, is a different one
 
 iOS asks for your authorization for each one. You can withdraw it in the iPhone’s Settings.
 
-- **Camera:** take photos, read QR codes and serve websites you authorize. Photos taken with the app’s camera go to the Photos app, not to the vault.
-- **Microphone:** only for websites opened in the browser, if you authorize it.
-- **Photos:** show the latest photo in the camera, save the photos taken with it and delete originals you have already imported. iOS always asks for confirmation before deleting.
+- **Camera:** take photos, record videos, read QR codes and serve websites you authorize. Photos taken with the camera disguise go to the Photos app. Photos and videos made inside the vault, with the **+** button, go only to the vault.
+- **Microphone:** record the sound of videos made inside the vault and serve websites opened in the browser, if you authorize it.
+- **Photos:** show the latest photo in the camera, save the photos taken with it, find what is also in the vault and delete the items you choose. The search only runs when you open **Copies in Photos**. The comparison is made on the device, and nothing is sent to us. If an item is only in your iCloud Photos, iOS may download it from Apple to compare. iOS always asks for confirmation before deleting.
 - **Face ID:** open the app without typing the passcode.
 
 The app does not ask for your location or your contacts.

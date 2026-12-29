@@ -49,6 +49,12 @@ The app keeps only the still image of a Live Photo. Keep the original in the Pho
 
 In the Photos app, tap Share and choose Cam Vault. The item is encrypted right away and appears in Imported when you open the vault.
 
+### Find What Is Both in Photos and in the Vault
+
+Open **Settings > Copies in Photos**. The app compares your photo library with the open vault and shows both versions side by side. Identical items come selected. Items that are only similar, Live Photos and photos edited in Photos do not. Check them, tap **Delete Items from Photos** and confirm when the iPhone asks. The items stay in **Recently Deleted** for up to 30 days.
+
+If a photo is missing, allow access to all photos in the iPhone Settings.
+
 ## Browser
 
 ### A Website Doesn’t Work

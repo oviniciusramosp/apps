@@ -49,9 +49,9 @@ O backup do aparelho, feito pelo iOS no iCloud ou em um computador, é outro. El
 
 O iOS pede sua autorização para cada uma. Você pode retirá-la nos Ajustes do iPhone.
 
-- **Câmera:** tirar fotos, ler QR codes e atender sites que você autorizar. As fotos tiradas na câmera do app vão para o app Fotos, não para o vault.
-- **Microfone:** só para sites abertos no navegador, se você autorizar.
-- **Fotos:** mostrar a última foto na câmera, salvar as fotos tiradas nela e apagar os originais que você já importou. O iOS sempre pede confirmação antes de apagar.
+- **Câmera:** tirar fotos, gravar vídeos, ler QR codes e atender sites que você autorizar. As fotos da câmera de disfarce vão para o app Fotos. As fotos e os vídeos feitos dentro do vault, pelo botão **+**, vão só para o vault.
+- **Microfone:** gravar o som dos vídeos feitos dentro do vault e atender sites abertos no navegador, se você autorizar.
+- **Fotos:** mostrar a última foto na câmera, salvar as fotos tiradas nela, procurar o que também está no vault e apagar os itens que você escolher. A procura só acontece quando você abre **Cópias no App Fotos**. A comparação é feita no aparelho, e nada é enviado a nós. Se um item estiver só nas suas Fotos do iCloud, o iOS pode baixá-lo da Apple para comparar. O iOS sempre pede confirmação antes de apagar.
 - **Face ID:** abrir o app sem digitar a senha.
 
 O app não pede acesso à sua localização nem aos seus contatos.
